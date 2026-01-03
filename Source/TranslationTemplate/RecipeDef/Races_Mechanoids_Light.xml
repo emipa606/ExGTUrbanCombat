@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: gestate an armored constructoid -->
+  <build_ST_ArmoredConstructoid.label>gestate an armored constructoid</build_ST_ArmoredConstructoid.label>
+  <!-- EN: gestate an armored constructoid -->
+  <build_ST_ArmoredConstructoid.description>gestate an armored constructoid</build_ST_ArmoredConstructoid.description>
+  <!-- EN: Gestating mech. -->
+  <build_ST_ArmoredConstructoid.jobString>Gestating mech.</build_ST_ArmoredConstructoid.jobString>
+</LanguageData>

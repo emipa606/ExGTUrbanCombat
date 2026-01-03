@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33723.286
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{0bca1212-06f7-41e4-924a-1924a34d8d27}") = "ExperimentalGear", "ExperimentalGear\ExperimentalGear.csproj", "{9d6f9ce4-a3c2-44a0-95cd-905c14433603]}"
+EndProject
+Project("{1164bbf5-433e-4666-859e-d1bba2d54790}") = "CEMYDE_ExGTUrbanCombat", "CEMYDE_ExGTUrbanCombat\CEMYDE_ExGTUrbanCombat.csproj", "{fa2d2c2b-e045-4629-9c04-e2942d3a9998]}"
+EndProject
+Project("{dfa8904b-43c7-49be-89df-57acad9eafe4}") = "MYDE_ExGTUrbanCombat", "MYDE_ExGTUrbanCombat\MYDE_ExGTUrbanCombat.csproj", "{db2323de-e0d1-4185-b952-154b26226fbf]}"
+EndProject
+Project("{265df8f3-3190-4a1e-9df0-0dac6f50b7e3}") = "WeaponUtilityII", "WeaponUtilityII\WeaponUtilityII.csproj", "{b66c71cd-2cc3-4db8-ad82-5271f6ce8cbb]}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9d6f9ce4-a3c2-44a0-95cd-905c14433603}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9d6f9ce4-a3c2-44a0-95cd-905c14433603}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9d6f9ce4-a3c2-44a0-95cd-905c14433603}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9d6f9ce4-a3c2-44a0-95cd-905c14433603}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4bf5a925-895d-49ba-a223-16315f41e964}
+	EndGlobalSection
+EndGlobal

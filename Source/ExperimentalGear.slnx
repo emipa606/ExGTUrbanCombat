@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/.github/">
+    <File Path="../.github/copilot-instructions.md" />
+  </Folder>
+  <Configurations>
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="CEMYDE_ExGTUrbanCombat/CEMYDE_ExGTUrbanCombat.csproj" Type="1164bbf5-433e-4666-859e-d1bba2d54790" />
+  <Project Path="ExperimentalGear/ExperimentalGear.csproj" Type="0bca1212-06f7-41e4-924a-1924a34d8d27" />
+  <Project Path="MYDE_ExGTUrbanCombat/MYDE_ExGTUrbanCombat.csproj" Type="dfa8904b-43c7-49be-89df-57acad9eafe4" />
+  <Project Path="WeaponUtilityII/WeaponUtilityII.csproj" Type="265df8f3-3190-4a1e-9df0-0dac6f50b7e3" />
+</Solution>

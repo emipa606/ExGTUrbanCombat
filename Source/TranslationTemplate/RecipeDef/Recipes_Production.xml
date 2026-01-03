@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: make Stable Stock -->
+  <Make_ST_StableStock.label>make Stable Stock</Make_ST_StableStock.label>
+  <!-- EN: Make a Stable Stock. -->
+  <Make_ST_StableStock.description>Make a Stable Stock.</Make_ST_StableStock.description>
+  <!-- EN: Making Stable Stock. -->
+  <Make_ST_StableStock.jobString>Making Stable Stock.</Make_ST_StableStock.jobString>
+</LanguageData>

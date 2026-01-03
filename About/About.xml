@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>ExGT UrbanCombat (Continued)</name>
+  <packageId>Mlie.ExGTUrbanCombat</packageId>
+  <author>小面包</author>
+  <url>https://github.com/emipa606/ExGTUrbanCombat</url>
+  <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>Ludeon.Rimworld.Biotech</packageId>
+      <displayName>Rimworld Biotech</displayName>
+      <downloadUrl>https://store.steampowered.com/app/1826140/RimWorld__Biotech/</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.Rimworld.Biotech</li>
+    <li>CETeam.CombatExtended</li>
+    <li>XMB.Experimentalgear.TF</li>
+  </loadAfter>
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
+Update of 小面包s mod https://steamcommunity.com/sharedfiles/filedetails/?id=2946445530
+
+[img]https://img.litet.net/logos/Notice.png[/img]
+
+[table]
+    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/ExGTUrbanCombat][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
+    [/tr]
+    [tr]
+        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
+        [td][img]https://img.litet.net/logos/RemoveMayWork.png[/img][/td]
+    [/tr]
+[/table]
+	
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
+[h1]This mod adds some special equipment, buildings and weapons for urban combat[/h1]
+
+[h1]Details[/h1]
+
+UPDATE
+[b]Stable Stock[/b]:A bidirectional stable gun stock that allows inexperienced shooters to shoot steadily.
+[img]https://img.litet.net/AhjUkH9gLvzTOyq.png[/img]
+[img]https://img.litet.net/Dtvq1LdVTbH2xwg.png[/img]
+
+[b]Hemostatic Station[/b]:A medical station with automatic injection tube to provide hemostatic drugs for friendly troops in the range
+[img]https://img.litet.net/I1LmxzodFu7BTnt.gif[/img]
+
+[b]Mobile Barricade[/b]:A mobile bulletproof barricade deployed by a mechanoid explodes in front of it when it is destroyed
+[img]https://img.litet.net/fUObXd98MaJTqSF.gif[/img]
+[img]https://img.litet.net/j9DruV1XKJgEsPi.gif[/img]
+
+[b]Demolition Bomb[/b]:Sticky bomb launcher for urban demolition
+[img]https://img.litet.net/7Lqwv6ySKABHVE9.gif[/img]
+
+[b]Turret Belt[/b]:A portable machine gun tower that can be thrown out for deployment.
+[img]https://img.litet.net/gVrGvykh5ubTjp6.gif[/img]
+
+[b]Bulletproof equipment[/b]:Bullet-proof equipment commonly used in urban combat, including a shield and a helmet
+[img]https://img.litet.net/VwA6xeQoNCgsGmd.png[/img]
+[img]https://img.litet.net/HPObg4MdDe5Iuac.png[/img]
+
+[b]Experimental salvo rifle[/b]:An ancient Experimental salvo rifle,5 bullets can be fired at a time, thus improving the hit rate,unlock by Microelectronics Basics
+[img]https://img.litet.net/O9yWJkGANMLuDac.png[/img]
+
+[b]KS23K[/b]:A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel.
+[img]https://img.litet.net/yOEr9G83cUpzFuX.png[/img]
+
+[b]KS23KM[/b]A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel，Equipped with magnetic tracks，Able to launch demolition bomb
+[img]https://img.litet.net/nNleOCfJTHkDxyz.png[/img]
+
+[b]Carbine[/b]:Short-barrel rifle, used often in close quarters street battle.
+[img]https://img.litet.net/JXvBTC2GqjuRaIE.png[/img]
+
+dll by 空曜
+cepatch by float
+
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
+[list]
+[*] See if the error persists if you just have this mod and its requirements active.
+[*] If not, try adding your other mods until it happens again.
+[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
+[*] For best support, please use the Discord-channel for error-reporting.
+[*] Do not report errors by making a discussion-thread, I get no notification of that.
+[*] If you have the solution for a problem, please post it to the GitHub repository.
+[*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
+[/list]</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+</ModMetaData>

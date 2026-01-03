@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: carbine bullet -->
+  <Bullet_Carbine.label>carbine bullet</Bullet_Carbine.label>
+  <!-- EN: ks23	blast -->
+  <Bullet_KS23K.label>ks23	blast</Bullet_KS23K.label>
+  <!-- EN: G36C -->
+  <ST_CarbineA.label>G36C</ST_CarbineA.label>
+  <!-- EN: Short-barrel rifle, used often in close quarters street battle. -->
+  <ST_CarbineA.description>Short-barrel rifle, used often in close quarters street battle.</ST_CarbineA.description>
+  <!-- EN: stock -->
+  <ST_CarbineA.tools.stock.label>stock</ST_CarbineA.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineA.tools.barrel.label>barrel</ST_CarbineA.tools.barrel.label>
+  <!-- EN: G36C -->
+  <ST_CarbineA.verbs.Verb_Shoot.label>G36C</ST_CarbineA.verbs.Verb_Shoot.label>
+  <!-- EN: RX4 strom -->
+  <ST_CarbineB.label>RX4 strom</ST_CarbineB.label>
+  <!-- EN: A short and precise semi-automatic rifle, although slow in firing rate, still effective in the hands of skilled shooters. -->
+  <ST_CarbineB.description>A short and precise semi-automatic rifle, although slow in firing rate, still effective in the hands of skilled shooters.</ST_CarbineB.description>
+  <!-- EN: stock -->
+  <ST_CarbineB.tools.stock.label>stock</ST_CarbineB.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineB.tools.barrel.label>barrel</ST_CarbineB.tools.barrel.label>
+  <!-- EN: RX4 strom -->
+  <ST_CarbineB.verbs.Verb_Shoot.label>RX4 strom</ST_CarbineB.verbs.Verb_Shoot.label>
+  <!-- EN: M4carbine -->
+  <ST_CarbineC.label>M4carbine</ST_CarbineC.label>
+  <!-- EN: The three brust shot carbine guns are very disliked by pirates, so they often change them to fully automatic. -->
+  <ST_CarbineC.description>The three brust shot carbine guns are very disliked by pirates, so they often change them to fully automatic.</ST_CarbineC.description>
+  <!-- EN: stock -->
+  <ST_CarbineC.tools.stock.label>stock</ST_CarbineC.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineC.tools.barrel.label>barrel</ST_CarbineC.tools.barrel.label>
+  <!-- EN: M4carbine -->
+  <ST_CarbineC.verbs.Verb_Shoot.label>M4carbine</ST_CarbineC.verbs.Verb_Shoot.label>
+  <!-- EN: LVOA-C -->
+  <ST_CarbineD.label>LVOA-C</ST_CarbineD.label>
+  <!-- EN: A lightweight semi-automatic rifle with excellent ergonomics, it is very lightweight and fast. -->
+  <ST_CarbineD.description>A lightweight semi-automatic rifle with excellent ergonomics, it is very lightweight and fast.</ST_CarbineD.description>
+  <!-- EN: stock -->
+  <ST_CarbineD.tools.stock.label>stock</ST_CarbineD.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineD.tools.barrel.label>barrel</ST_CarbineD.tools.barrel.label>
+  <!-- EN: LVOA-C -->
+  <ST_CarbineD.verbs.Verb_Shoot.label>LVOA-C</ST_CarbineD.verbs.Verb_Shoot.label>
+  <!-- EN: PDR-D -->
+  <ST_CarbineE.label>PDR-D</ST_CarbineE.label>
+  <!-- EN: Small bullpup rifle with fierce firepower at close range. -->
+  <ST_CarbineE.description>Small bullpup rifle with fierce firepower at close range.</ST_CarbineE.description>
+  <!-- EN: stock -->
+  <ST_CarbineE.tools.stock.label>stock</ST_CarbineE.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineE.tools.barrel.label>barrel</ST_CarbineE.tools.barrel.label>
+  <!-- EN: PDR-D -->
+  <ST_CarbineE.verbs.Verb_Shoot.label>PDR-D</ST_CarbineE.verbs.Verb_Shoot.label>
+  <!-- EN: M4(StableStock) -->
+  <ST_CarbineSC.label>M4(StableStock)</ST_CarbineSC.label>
+  <!-- EN: Short-barrel rifle, used often in close quarters street battle.Equipped with a Stable Stock，Slightly improve range and shooting accuracy. -->
+  <ST_CarbineSC.description>Short-barrel rifle, used often in close quarters street battle.Equipped with a Stable Stock，Slightly improve range and shooting accuracy.</ST_CarbineSC.description>
+  <!-- EN: stock -->
+  <ST_CarbineSC.tools.stock.label>stock</ST_CarbineSC.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineSC.tools.barrel.label>barrel</ST_CarbineSC.tools.barrel.label>
+  <!-- EN: M4(StableStock) -->
+  <ST_CarbineSC.verbs.Verb_Shoot.label>M4(StableStock)</ST_CarbineSC.verbs.Verb_Shoot.label>
+  <!-- EN: LVOA(StableStock) -->
+  <ST_CarbineSD.label>LVOA(StableStock)</ST_CarbineSD.label>
+  <!-- EN: Short-barrel rifle, used often in close quarters street battle.Equipped with a Stable Stock，Slightly improve range and shooting accuracy. -->
+  <ST_CarbineSD.description>Short-barrel rifle, used often in close quarters street battle.Equipped with a Stable Stock，Slightly improve range and shooting accuracy.</ST_CarbineSD.description>
+  <!-- EN: stock -->
+  <ST_CarbineSD.tools.stock.label>stock</ST_CarbineSD.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_CarbineSD.tools.barrel.label>barrel</ST_CarbineSD.tools.barrel.label>
+  <!-- EN: LVOA(StableStock) -->
+  <ST_CarbineSD.verbs.Verb_Shoot.label>LVOA(StableStock)</ST_CarbineSD.verbs.Verb_Shoot.label>
+  <!-- EN: KS23K -->
+  <ST_KS23K.label>KS23K</ST_KS23K.label>
+  <!-- EN: A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel. -->
+  <ST_KS23K.description>A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel.</ST_KS23K.description>
+  <!-- EN: Secondary Weapon -->
+  <ST_KS23K.comps.CompSecondaryVerb.description>Secondary Weapon</ST_KS23K.comps.CompSecondaryVerb.description>
+  <!-- EN: Tear gas launcher -->
+  <ST_KS23K.comps.CompSecondaryVerb.secondaryWeaponLabel>Tear gas launcher</ST_KS23K.comps.CompSecondaryVerb.secondaryWeaponLabel>
+  <!-- EN: stock -->
+  <ST_KS23K.tools.stock.label>stock</ST_KS23K.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_KS23K.tools.barrel.label>barrel</ST_KS23K.tools.barrel.label>
+  <!-- EN: KS23K -->
+  <ST_KS23K.verbs.Verb_Shoot.label>KS23K</ST_KS23K.verbs.Verb_Shoot.label>
+  <!-- EN: KS23KM -->
+  <ST_KS23KM.label>KS23KM</ST_KS23KM.label>
+  <!-- EN: A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel，This improved version is equipped with a magnetic track, which greatly increases the range，Its magnetic track can also project wall Demolition bombs -->
+  <ST_KS23KM.description>A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel，This improved version is equipped with a magnetic track, which greatly increases the range，Its magnetic track can also project wall Demolition bombs</ST_KS23KM.description>
+  <!-- EN: Secondary Weapon -->
+  <ST_KS23KM.comps.CompSecondaryVerb.description>Secondary Weapon</ST_KS23KM.comps.CompSecondaryVerb.description>
+  <!-- EN: Demolition Bomb -->
+  <ST_KS23KM.comps.CompSecondaryVerb.secondaryWeaponLabel>Demolition Bomb</ST_KS23KM.comps.CompSecondaryVerb.secondaryWeaponLabel>
+  <!-- EN: DemolitionBomb -->
+  <ST_KS23KM.comps.CompSecondaryVerb.verbProps.label>DemolitionBomb</ST_KS23KM.comps.CompSecondaryVerb.verbProps.label>
+  <!-- EN: stock -->
+  <ST_KS23KM.tools.stock.label>stock</ST_KS23KM.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_KS23KM.tools.barrel.label>barrel</ST_KS23KM.tools.barrel.label>
+  <!-- EN: KS23KM -->
+  <ST_KS23KM.verbs.Verb_Shoot.label>KS23KM</ST_KS23KM.verbs.Verb_Shoot.label>
+  <!-- EN: KS23K(StableStock) -->
+  <ST_KS23S.label>KS23K(StableStock)</ST_KS23S.label>
+  <!-- EN: A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel,Equipped with a Stable Stock，Slightly improve range and shooting accuracy. -->
+  <ST_KS23S.description>A semi-automatic version of the horror shotgun with auto cannon barrel as the barrel,Equipped with a Stable Stock，Slightly improve range and shooting accuracy.</ST_KS23S.description>
+  <!-- EN: Secondary Weapon -->
+  <ST_KS23S.comps.CompSecondaryVerb.description>Secondary Weapon</ST_KS23S.comps.CompSecondaryVerb.description>
+  <!-- EN: Tear gas launcher -->
+  <ST_KS23S.comps.CompSecondaryVerb.secondaryWeaponLabel>Tear gas launcher</ST_KS23S.comps.CompSecondaryVerb.secondaryWeaponLabel>
+  <!-- EN: stock -->
+  <ST_KS23S.tools.stock.label>stock</ST_KS23S.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_KS23S.tools.barrel.label>barrel</ST_KS23S.tools.barrel.label>
+  <!-- EN: KS23K(StableStock) -->
+  <ST_KS23S.verbs.Verb_Shoot.label>KS23K(StableStock)</ST_KS23S.verbs.Verb_Shoot.label>
+  <!-- EN: Experimental salvo rifle -->
+  <ST_L5Experimental.label>Experimental salvo rifle</ST_L5Experimental.label>
+  <!-- EN: An ancient Experimental salvo rifle,5 bullets can be fired at a time, thus improving the hit rate. -->
+  <ST_L5Experimental.description>An ancient Experimental salvo rifle,5 bullets can be fired at a time, thus improving the hit rate.</ST_L5Experimental.description>
+  <!-- EN: stock -->
+  <ST_L5Experimental.tools.stock.label>stock</ST_L5Experimental.tools.stock.label>
+  <!-- EN: barrel -->
+  <ST_L5Experimental.tools.barrel.label>barrel</ST_L5Experimental.tools.barrel.label>
+  <!-- EN: Experimental salvo rifle -->
+  <ST_L5Experimental.verbs.Verb_Shoot.label>Experimental salvo rifle</ST_L5Experimental.verbs.Verb_Shoot.label>
+</LanguageData>

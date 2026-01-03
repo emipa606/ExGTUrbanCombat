@@ -1,0 +1,81 @@
+ManifestFileVersion: 0
+CRC: 1617242543
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4fe9d23cfa7a5ab6db860d615785eb7c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ce3b6d18a872ca8039cd5eb3c4fb7ef5
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 4fe9d23cfa7a5ab6db860d615785eb7c
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Icon/SpawnBarricade.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_L5.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/UI/ST_StickyBomb.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/TacticalTurret_Top.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/ST_Barricade_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_helmet_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_helmet_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_Carbine/ST_CarbineB.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_BulletproofShield/ST_BulletproofShield_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/AllegianceOverlays/ST_ArmoredConstructoid_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/ST_MechanicalArm.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_StickyBomb_west.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/AllegianceOverlays/ST_ArmoredConstructoid_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_CarbineSD.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_StableStock.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_Carbine/ST_CarbineA.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Icon/False1.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_HemostaticStation_west.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/AllegianceOverlays/ST_ArmoredConstructoid_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_HemostaticStation_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_BulletproofShield/ST_BulletproofShield_west.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_StickyBomb_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_BulletproofShield/ST_BulletproofShield_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Ammo/ST_Bomb.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_Carbine/ST_CarbineC.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/UI/SGM_B.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_CarbineSC.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/ST_Barricade_west.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_StickyBomb_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/Pipe.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/ST_ArmoredConstructoid_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_HemostaticStation_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/ST_HemostaticStation.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/TurretMicro_Base.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/ST_Barricade_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_Carbine/ST_CarbineD.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/UI/SG_P.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_KS23KM.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_Turret_west.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_BulletproofShield/ST_BulletproofShield.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_StickyBomb_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_KS23S.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_Carbine/ST_CarbineE.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_Turret_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Sounds/Weapon/TF_shoot1.ogg
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/ST_ArmoredConstructoid_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_BulletproofShield/ST_BulletproofShield_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/UI/ST_TurretIcon.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Pawn/ST_ArmoredConstructoid_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/ST_Barricade_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/UI/SGM.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_helmet_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/TurretMicro_MenuIcon.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Weapon/ST_KS23K.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Building/ST_BarricadeIcon.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_HemostaticStation_south.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_Turret_north.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Sounds/Weapon/TF_shoot3.ogg
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/Things/Apparel/ST_Turret_east.png
+- Assets/Data/Mlie.ExGTUrbanCombat/Textures/UI/SG.png
+Dependencies: []

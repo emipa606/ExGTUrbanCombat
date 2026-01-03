@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Micro-turret gun -->
+  <MYDE_Gun_MicroTurretTop.label>Micro-turret gun</MYDE_Gun_MicroTurretTop.label>
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <MYDE_Gun_MicroTurretTop.description>A simple automatic gun made to be mounted on a turret.</MYDE_Gun_MicroTurretTop.description>
+  <!-- EN: Micro-turret gun -->
+  <MYDE_Gun_MicroTurretTop.verbs.Verb_Shoot.label>Micro-turret gun</MYDE_Gun_MicroTurretTop.verbs.Verb_Shoot.label>
+  <!-- EN: DemolitionBomb -->
+  <MYDE_Projectile_DemolitionBomb.label>DemolitionBomb</MYDE_Projectile_DemolitionBomb.label>
+  <!-- EN: hemostatic station projectile -->
+  <MYDE_Projectile_HemostaticStation.label>hemostatic station projectile</MYDE_Projectile_HemostaticStation.label>
+  <!-- EN: Micro-turret projectile -->
+  <MYDE_Projectile_MicroTurret.label>Micro-turret projectile</MYDE_Projectile_MicroTurret.label>
+  <!-- EN: mini-turret bullet -->
+  <MYDE_Projectile_MiniTurret.label>mini-turret bullet</MYDE_Projectile_MiniTurret.label>
+  <!-- EN: mobile barricade projectile -->
+  <MYDE_Projectile_SpawnBarricade.label>mobile barricade projectile</MYDE_Projectile_SpawnBarricade.label>
+  <!-- EN: Micro turret capsules -->
+  <MYDE_ST_Turret_Item.label>Micro turret capsules</MYDE_ST_Turret_Item.label>
+  <!-- EN: Micro turret capsules，Inside is a self powered turret, which will unfold the bracket when landing -->
+  <MYDE_ST_Turret_Item.description>Micro turret capsules，Inside is a self powered turret, which will unfold the bracket when landing</MYDE_ST_Turret_Item.description>
+  <!-- EN: Micro-turret -->
+  <MYDE_Turret_MicroTurret.label>Micro-turret</MYDE_Turret_MicroTurret.label>
+  <!-- EN: A portable automatic turret. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <MYDE_Turret_MicroTurret.description>A portable automatic turret. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.</MYDE_Turret_MicroTurret.description>
+  <!-- EN: bulletproof helmet -->
+  <ST_AdvancedHelmet.label>bulletproof helmet</ST_AdvancedHelmet.label>
+  <!-- EN: A heavyweight combat helmet with a complex design, reinforced with plasteel. -->
+  <ST_AdvancedHelmet.description>A heavyweight combat helmet with a complex design, reinforced with plasteel.</ST_AdvancedHelmet.description>
+  <!-- EN: Mobile Barricade -->
+  <ST_Barricade.label>Mobile Barricade</ST_Barricade.label>
+  <!-- EN: A kind of mobile bunker, which can be rapidly deployed and dismantled. When it is destroyed, it will blast the front area. -->
+  <ST_Barricade.description>A kind of mobile bunker, which can be rapidly deployed and dismantled. When it is destroyed, it will blast the front area.</ST_Barricade.description>
+  <!-- EN: Bulletproof Shield -->
+  <ST_BulletproofShield.label>Bulletproof Shield</ST_BulletproofShield.label>
+  <!-- EN: A shield made of bulletproof material, which can resist bullet fire, Because of its special design, soldiers can use main weapon while holding shields，and is often used in urban combat. -->
+  <ST_BulletproofShield.description>A shield made of bulletproof material, which can resist bullet fire, Because of its special design, soldiers can use main weapon while holding shields，and is often used in urban combat.</ST_BulletproofShield.description>
+  <!-- EN: Hemostatic Station -->
+  <ST_HemostaticStation.label>Hemostatic Station</ST_HemostaticStation.label>
+  <!-- EN: A platform for automatically providing coagulant injection to nearby friendly forces. -->
+  <ST_HemostaticStation.description>A platform for automatically providing coagulant injection to nearby friendly forces.</ST_HemostaticStation.description>
+  <!-- EN: grenade -->
+  <ST_HemostaticStation.comps.CompApparelReloadable.chargeNoun>grenade</ST_HemostaticStation.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <ST_HemostaticStation.comps.CompApparelReloadable.cooldownGerund>on cooldown</ST_HemostaticStation.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: Hemostatic Station -->
+  <ST_HemostaticStation.verbs.Hemostatic_Station.label>Hemostatic Station</ST_HemostaticStation.verbs.Hemostatic_Station.label>
+  <!-- EN: Hemostatic Station -->
+  <ST_HemostaticStationActive.label>Hemostatic Station</ST_HemostaticStationActive.label>
+  <!-- EN: Active hemostatic station. -->
+  <ST_HemostaticStationActive.description>Active hemostatic station.</ST_HemostaticStationActive.description>
+  <!-- EN: 倒计时： -->
+  <ST_HemostaticStationActive.comps.CompDestroyAfterDelay.countdownLabel>倒计时：</ST_HemostaticStationActive.comps.CompDestroyAfterDelay.countdownLabel>
+  <!-- EN: DemolitionBomb -->
+  <ST_StickyBomb.label>DemolitionBomb</ST_StickyBomb.label>
+  <!-- EN: Bomb launcher dedicated to urban demolition. -->
+  <ST_StickyBomb.description>Bomb launcher dedicated to urban demolition.</ST_StickyBomb.description>
+  <!-- EN: grenade -->
+  <ST_StickyBomb.comps.CompApparelReloadable.chargeNoun>grenade</ST_StickyBomb.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <ST_StickyBomb.comps.CompApparelReloadable.cooldownGerund>on cooldown</ST_StickyBomb.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: DemolitionBomb -->
+  <ST_StickyBomb.verbs.DemolitionBomb.label>DemolitionBomb</ST_StickyBomb.verbs.DemolitionBomb.label>
+  <!-- EN: Turret Belt -->
+  <ST_Turret.label>Turret Belt</ST_Turret.label>
+  <!-- EN: A portable machine gun tower that can be thrown out for deployment. -->
+  <ST_Turret.description>A portable machine gun tower that can be thrown out for deployment.</ST_Turret.description>
+  <!-- EN: grenade -->
+  <ST_Turret.comps.CompApparelReloadable.chargeNoun>grenade</ST_Turret.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <ST_Turret.comps.CompApparelReloadable.cooldownGerund>on cooldown</ST_Turret.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: Turret Belt -->
+  <ST_Turret.verbs.Turret_Belt.label>Turret Belt</ST_Turret.verbs.Turret_Belt.label>
+</LanguageData>

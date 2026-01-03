@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Armored constructoid -->
+  <ST_ArmoredConstructoid.label>Armored constructoid</ST_ArmoredConstructoid.label>
+  <!-- EN: A small mechanoid designed to perform construction tasks. It is equipped with a mechanical arm and medium armor. -->
+  <ST_ArmoredConstructoid.description>A small mechanoid designed to perform construction tasks. It is equipped with a mechanical arm and medium armor.</ST_ArmoredConstructoid.description>
+  <!-- EN: Arrange a movable Barricade, which will blast directly in front when it is destroyed -->
+  <ST_ArmoredConstructoid.comps.Comp_SpawnBarricade.Desc>Arrange a movable Barricade, which will blast directly in front when it is destroyed</ST_ArmoredConstructoid.comps.Comp_SpawnBarricade.Desc>
+  <!-- EN: Lay out a Barricade -->
+  <ST_ArmoredConstructoid.comps.Comp_SpawnBarricade.Label>Lay out a Barricade</ST_ArmoredConstructoid.comps.Comp_SpawnBarricade.Label>
+  <!-- EN: head -->
+  <ST_ArmoredConstructoid.tools.head.label>head</ST_ArmoredConstructoid.tools.head.label>
+  <!-- EN: torso -->
+  <ST_ArmoredConstructoid.tools.torso.label>torso</ST_ArmoredConstructoid.tools.torso.label>
+</LanguageData>

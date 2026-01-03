@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: MechanicalArm -->
+  <ST_MechanicalArm.label>MechanicalArm</ST_MechanicalArm.label>
+  <!-- EN: A mechanical arm to help the mech carry out construction work. -->
+  <ST_MechanicalArm.description>A mechanical arm to help the mech carry out construction work.</ST_MechanicalArm.description>
+  <!-- EN: arm -->
+  <ST_MechanicalArm.tools.arm.label>arm</ST_MechanicalArm.tools.arm.label>
+  <!-- EN: head -->
+  <ST_MechanicalArm.tools.head.label>head</ST_MechanicalArm.tools.head.label>
+</LanguageData>
