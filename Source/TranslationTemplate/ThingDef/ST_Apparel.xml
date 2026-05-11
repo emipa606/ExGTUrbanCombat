@@ -50,8 +50,8 @@
   <ST_HemostaticStationActive.label>Hemostatic Station</ST_HemostaticStationActive.label>
   <!-- EN: Active hemostatic station. -->
   <ST_HemostaticStationActive.description>Active hemostatic station.</ST_HemostaticStationActive.description>
-  <!-- EN: 倒计时： -->
-  <ST_HemostaticStationActive.comps.CompDestroyAfterDelay.countdownLabel>倒计时：</ST_HemostaticStationActive.comps.CompDestroyAfterDelay.countdownLabel>
+  <!-- EN: Time remaining -->
+  <ST_HemostaticStationActive.comps.CompDestroyAfterDelay.countdownLabel>Time remaining</ST_HemostaticStationActive.comps.CompDestroyAfterDelay.countdownLabel>
   <!-- EN: DemolitionBomb -->
   <ST_StickyBomb.label>DemolitionBomb</ST_StickyBomb.label>
   <!-- EN: Bomb launcher dedicated to urban demolition. -->
