@@ -63,4 +63,7 @@
   <ST_Turret.comps.CompApparelReloadable.chargeNoun>Granate</ST_Turret.comps.CompApparelReloadable.chargeNoun>
   <ST_Turret.comps.CompApparelReloadable.cooldownGerund>bei Abklingzeit</ST_Turret.comps.CompApparelReloadable.cooldownGerund>
   <ST_Turret.verbs.Turret_Belt.label>Geschützturm Gürtel</ST_Turret.verbs.Turret_Belt.label>
+  <!-- EN: Explodes in -->
+  <MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>Explodiert in</MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>
+  <!-- EN: Time remaining -->
 </LanguageData>

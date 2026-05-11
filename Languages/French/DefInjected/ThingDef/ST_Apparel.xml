@@ -63,4 +63,7 @@
   <ST_Turret.comps.CompApparelReloadable.chargeNoun>grenade</ST_Turret.comps.CompApparelReloadable.chargeNoun>
   <ST_Turret.comps.CompApparelReloadable.cooldownGerund>sur le temps de recharge</ST_Turret.comps.CompApparelReloadable.cooldownGerund>
   <ST_Turret.verbs.Turret_Belt.label>Ceinture de tourelles</ST_Turret.verbs.Turret_Belt.label>
+  <!-- EN: Explodes in -->
+  <MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>Explose en</MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>
+  <!-- EN: Time remaining -->
 </LanguageData>

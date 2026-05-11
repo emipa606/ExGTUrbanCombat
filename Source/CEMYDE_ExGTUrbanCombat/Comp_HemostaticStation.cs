@@ -55,7 +55,7 @@ public class Comp_HemostaticStation : ThingComp
                     foreach (var hediff in hediffs)
                     {
                         if (hediff.TendableNow() &&
-                            (hediff is Hediff_Injury || hediff is Hediff_MissingPart))
+                            hediff is Hediff_Injury or Hediff_MissingPart)
                         {
                             list3.Add(hediff);
                         }
@@ -106,7 +106,7 @@ public class Comp_HemostaticStation : ThingComp
         var list = new List<Hediff>();
         foreach (var hediff in hediffs)
         {
-            if (hediff.TendableNow() && (hediff is Hediff_Injury || hediff is Hediff_MissingPart))
+            if (hediff.TendableNow() && hediff is Hediff_Injury or Hediff_MissingPart)
             {
                 list.Add(hediff);
             }
@@ -130,7 +130,7 @@ public class Comp_HemostaticStation : ThingComp
         var list = new List<Hediff>();
         foreach (var hediff in hediffs)
         {
-            if (hediff.TendableNow() && (hediff is Hediff_Injury || hediff is Hediff_MissingPart))
+            if (hediff.TendableNow() && hediff is Hediff_Injury or Hediff_MissingPart)
             {
                 list.Add(hediff);
             }

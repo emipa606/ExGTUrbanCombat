@@ -76,4 +76,7 @@
   <ST_Turret.comps.CompApparelReloadable.chargeNoun>手榴弹</ST_Turret.comps.CompApparelReloadable.chargeNoun>
   <ST_Turret.comps.CompApparelReloadable.cooldownGerund>冷却中</ST_Turret.comps.CompApparelReloadable.cooldownGerund>
   <ST_Turret.verbs.Turret_Belt.label>炮塔带</ST_Turret.verbs.Turret_Belt.label>
+  <!-- EN: Explodes in -->
+  <MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>爆炸</MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>
+  <!-- EN: Time remaining -->
 </LanguageData>

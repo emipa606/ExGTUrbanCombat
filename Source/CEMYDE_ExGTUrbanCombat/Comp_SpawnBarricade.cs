@@ -9,10 +9,9 @@ namespace MYDE_ExGTUrbanCombat;
 [StaticConstructorOnStartup]
 public class Comp_SpawnBarricade : ThingComp
 {
-    public int ColdDownTick;
-
     private Texture2D barricadeFinish;
     private Texture2D barricadeUnFinish;
+    public int ColdDownTick;
 
     public string Label;
 
@@ -69,10 +68,11 @@ public class Comp_SpawnBarricade : ThingComp
         if (ColdDownTick < Props.ColdDownMax)
         {
             ColdDownTick++;
-            if (barricadeUnFinish == null) 
+            if (barricadeUnFinish == null)
             {
                 barricadeUnFinish = ContentFinder<Texture2D>.Get(Props.UI_UnFinish_Patch);
             }
+
             Label = (Props.ColdDownMax - ColdDownTick).ToStringSecondsFromTicks();
             yield return new Command_Action
             {
@@ -84,10 +84,11 @@ public class Comp_SpawnBarricade : ThingComp
         }
         else if (ColdDownTick >= Props.ColdDownMax)
         {
-            if (barricadeFinish == null) {
+            if (barricadeFinish == null)
+            {
                 barricadeFinish = ContentFinder<Texture2D>.Get(Props.UI_Finish_Patch);
             }
-            
+
             Label = Props.Label;
             yield return new Command_Action
             {
@@ -97,7 +98,7 @@ public class Comp_SpawnBarricade : ThingComp
                 icon = barricadeFinish
             };
         }
-        
+
         if (DebugSettings.ShowDevGizmos)
         {
             yield return new Command_Action

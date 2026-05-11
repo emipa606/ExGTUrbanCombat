@@ -51,30 +51,11 @@ public class Projectile_DemolitionBomb_CE : Projectile
             effecter.Cleanup();
         }
 
-        var position = Position;
-        var map2 = map;
-        var explosionRadius = def.projectile.explosionRadius;
-        var damageDef = def.projectile.damageDef;
-        var thing = launcher;
-        var damageAmount = DamageAmount;
-        var armorPenetration = ArmorPenetration;
-        var soundExplode = def.projectile.soundExplode;
-        var thingDef = equipmentDef;
-        var thingDef2 = def;
-        var thing2 = intendedTarget.Thing;
-        var postExplosionSpawnThingDef = def.projectile.postExplosionSpawnThingDef;
-        var postExplosionSpawnThingDefWater = def.projectile.postExplosionSpawnThingDefWater;
-        var postExplosionSpawnChance = def.projectile.postExplosionSpawnChance;
-        var postExplosionSpawnThingCount = def.projectile.postExplosionSpawnThingCount;
-        var postExplosionGasType = def.projectile.postExplosionGasType;
-        var preExplosionSpawnThingDef = def.projectile.preExplosionSpawnThingDef;
-        var preExplosionSpawnChance = def.projectile.preExplosionSpawnChance;
-        var preExplosionSpawnThingCount = def.projectile.preExplosionSpawnThingCount;
         var drawPos = launcher.DrawPos;
         var vector = Position.ToVector3Shifted();
         var angle = (drawPos - vector).AngleFlat();
         var range = def.projectile.stoppingPower;
         var vector3_By_AngleFlat = MYDE_ModFront.GetVector3_By_AngleFlat(vector, range, angle);
-        var intVec = vector3_By_AngleFlat.ToIntVec3();
+        vector3_By_AngleFlat.ToIntVec3();
     }
 }

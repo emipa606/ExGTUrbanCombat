@@ -8,10 +8,9 @@ namespace MYDE_ExGTUrbanCombat;
 [StaticConstructorOnStartup]
 public class Comp_SpawnBarricade : ThingComp
 {
-    public int ColdDownTick;
-
     private Texture2D barricadeFinish;
     private Texture2D barricadeUnFinish;
+    public int ColdDownTick;
 
     public string Label;
 
@@ -68,10 +67,11 @@ public class Comp_SpawnBarricade : ThingComp
         if (ColdDownTick < Props.ColdDownMax)
         {
             ColdDownTick++;
-            if (barricadeUnFinish == null) 
+            if (barricadeUnFinish == null)
             {
                 barricadeUnFinish = ContentFinder<Texture2D>.Get(Props.UI_UnFinish_Patch);
             }
+
             Label = (Props.ColdDownMax - ColdDownTick).ToStringSecondsFromTicks();
             yield return new Command_Action
             {
@@ -83,10 +83,11 @@ public class Comp_SpawnBarricade : ThingComp
         }
         else if (ColdDownTick >= Props.ColdDownMax)
         {
-            if (barricadeFinish == null) {
+            if (barricadeFinish == null)
+            {
                 barricadeFinish = ContentFinder<Texture2D>.Get(Props.UI_Finish_Patch);
             }
-            
+
             Label = Props.Label;
             yield return new Command_Action
             {
@@ -152,43 +153,26 @@ public class Comp_SpawnBarricade : ThingComp
                 var centerVector = Target.CenterVector3;
                 var num = (drawPos - centerVector).AngleFlat();
                 var rot = Rot4.North;
-                if (num is >= 0f and < 45f)
+                switch (num)
                 {
-                    rot = Rot4.South;
-                }
-                else if (num is >= 45f and < 90f)
-                {
-                    rot = Rot4.West;
-                }
-
-                if (num is >= 90f and < 135f)
-                {
-                    rot = Rot4.West;
-                }
-
-                if (num is >= 135f and < 180f)
-                {
-                    rot = Rot4.North;
-                }
-
-                if (num is >= 180f and < 225f)
-                {
-                    rot = Rot4.North;
-                }
-
-                if (num is >= 225f and < 270f)
-                {
-                    rot = Rot4.East;
-                }
-
-                if (num is >= 270f and < 315f)
-                {
-                    rot = Rot4.East;
-                }
-
-                if (num is >= 315f and < 360f)
-                {
-                    rot = Rot4.South;
+                    case >= 0f and < 45f:
+                        rot = Rot4.South;
+                        break;
+                    case >= 45f and < 90f:
+                    case >= 90f and < 135f:
+                        rot = Rot4.West;
+                        break;
+                    case >= 135f and < 180f:
+                    case >= 180f and < 225f:
+                        rot = Rot4.North;
+                        break;
+                    case >= 225f and < 270f:
+                    case >= 270f and < 315f:
+                        rot = Rot4.East;
+                        break;
+                    case >= 315f and < 360f:
+                        rot = Rot4.South;
+                        break;
                 }
 
                 var list = new List<IntVec3>();

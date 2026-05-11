@@ -51,8 +51,6 @@ public class Projectile_DemolitionBomb : Projectile
             effecter.Cleanup();
         }
 
-        var position = Position;
-        var map2 = map;
         var explosionRadius = def.projectile.explosionRadius;
         var damageDef = def.projectile.damageDef;
         var thing = launcher;
@@ -76,7 +74,7 @@ public class Projectile_DemolitionBomb : Projectile
         var range = def.projectile.stoppingPower;
         var vector3_By_AngleFlat = MYDE_ModFront.GetVector3_By_AngleFlat(vector, range, angle);
         var intVec = vector3_By_AngleFlat.ToIntVec3();
-        GenExplosion.DoExplosion(intVec, map2, explosionRadius, damageDef, thing, damageAmount, armorPenetration,
+        GenExplosion.DoExplosion(intVec, map, explosionRadius, damageDef, thing, damageAmount, armorPenetration,
             soundExplode, thingDef, thingDef2, thing2, postExplosionSpawnThingDef, postExplosionSpawnChance,
             postExplosionSpawnThingCount, postExplosionGasType, null, 0,
             def.projectile.applyDamageToExplosionCellsNeighbors,

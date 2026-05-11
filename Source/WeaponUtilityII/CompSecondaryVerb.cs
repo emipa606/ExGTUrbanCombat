@@ -9,13 +9,13 @@ internal class CompSecondaryVerb : ThingComp
 {
     private bool isSecondaryVerbSelected;
 
+    private Texture2D mainGraphic;
+
+    private Texture2D secondaryGraphic;
+
     public CompProperties_SecondaryVerb Props => (CompProperties_SecondaryVerb)props;
 
     public bool IsSecondaryVerbSelected => isSecondaryVerbSelected;
-
-    private Texture2D secondaryGraphic;
-    
-    private Texture2D mainGraphic;
 
     private CompEquippable EquipmentSource
     {
@@ -55,27 +55,30 @@ internal class CompSecondaryVerb : ThingComp
             yield break;
         }
 
-        
-        if (IsSecondaryVerbSelected) {
-            if (secondaryGraphic == null) {
+
+        if (IsSecondaryVerbSelected)
+        {
+            if (secondaryGraphic == null)
+            {
                 secondaryGraphic = ContentFinder<Texture2D>.Get(Props.secondaryCommandIcon, false);
             }
-            
-            
+
+
             yield return new Command_Action
             {
                 action = SwitchVerb,
-                defaultLabel = Props.secondaryWeaponLabel ,
+                defaultLabel = Props.secondaryWeaponLabel,
                 defaultDesc = Props.description,
                 icon = secondaryGraphic
             };
         }
-        else {
-
-            if (mainGraphic == null) {
+        else
+        {
+            if (mainGraphic == null)
+            {
                 mainGraphic = ContentFinder<Texture2D>.Get(Props.mainCommandIcon, false);
             }
-            
+
             yield return new Command_Action
             {
                 action = SwitchVerb,
@@ -84,8 +87,6 @@ internal class CompSecondaryVerb : ThingComp
                 icon = mainGraphic
             };
         }
-
-        
     }
 
     public override void PostExposeData()

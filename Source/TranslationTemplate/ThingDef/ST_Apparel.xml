@@ -24,6 +24,8 @@
   <MYDE_Turret_MicroTurret.label>Micro-turret</MYDE_Turret_MicroTurret.label>
   <!-- EN: A portable automatic turret. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
   <MYDE_Turret_MicroTurret.description>A portable automatic turret. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.</MYDE_Turret_MicroTurret.description>
+  <!-- EN: Explodes in -->
+  <MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>Explodes in</MYDE_Turret_MicroTurret.comps.Comp_MicroTurretExplosion.ExplosionLabel>
   <!-- EN: bulletproof helmet -->
   <ST_AdvancedHelmet.label>bulletproof helmet</ST_AdvancedHelmet.label>
   <!-- EN: A heavyweight combat helmet with a complex design, reinforced with plasteel. -->

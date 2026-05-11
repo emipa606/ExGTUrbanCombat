@@ -1,4 +1,7 @@
 # Changelog for ExGTUrbanCombat
 
+1.6.1 - Performance fixes, typos. Thank you Halicade
+
+
 1.6.0 - First publish
 
