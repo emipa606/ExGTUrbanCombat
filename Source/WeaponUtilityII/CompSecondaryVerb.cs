@@ -13,6 +13,10 @@ internal class CompSecondaryVerb : ThingComp
 
     public bool IsSecondaryVerbSelected => isSecondaryVerbSelected;
 
+    private Texture2D secondaryGraphic;
+    
+    private Texture2D mainGraphic;
+
     private CompEquippable EquipmentSource
     {
         get
@@ -51,19 +55,37 @@ internal class CompSecondaryVerb : ThingComp
             yield break;
         }
 
-        var text = IsSecondaryVerbSelected ? Props.secondaryCommandIcon : Props.mainCommandIcon;
-        if (text == "")
-        {
-            text = "UI/Buttons/Reload";
+        
+        if (IsSecondaryVerbSelected) {
+            if (secondaryGraphic == null) {
+                secondaryGraphic = ContentFinder<Texture2D>.Get(Props.secondaryCommandIcon, false);
+            }
+            
+            
+            yield return new Command_Action
+            {
+                action = SwitchVerb,
+                defaultLabel = Props.secondaryWeaponLabel ,
+                defaultDesc = Props.description,
+                icon = secondaryGraphic
+            };
+        }
+        else {
+
+            if (mainGraphic == null) {
+                mainGraphic = ContentFinder<Texture2D>.Get(Props.mainCommandIcon, false);
+            }
+            
+            yield return new Command_Action
+            {
+                action = SwitchVerb,
+                defaultLabel = Props.mainWeaponLabel,
+                defaultDesc = Props.description,
+                icon = mainGraphic
+            };
         }
 
-        yield return new Command_Action
-        {
-            action = SwitchVerb,
-            defaultLabel = IsSecondaryVerbSelected ? Props.secondaryWeaponLabel : Props.mainWeaponLabel,
-            defaultDesc = Props.description,
-            icon = ContentFinder<Texture2D>.Get(text, false)
-        };
+        
     }
 
     public override void PostExposeData()
