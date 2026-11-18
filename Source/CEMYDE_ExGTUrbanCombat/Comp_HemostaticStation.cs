@@ -8,16 +8,16 @@ namespace MYDE_ExGTUrbanCombat;
 [StaticConstructorOnStartup]
 public class Comp_HemostaticStation : ThingComp
 {
-    public readonly int GetPawnTickMax = 60;
-    public int GetPawnTick;
+    private readonly int GetPawnTickMax = 60;
+    private int GetPawnTick;
 
-    public int HealPawnTick;
+    private int HealPawnTick;
 
-    public Pawn TargetPawn_A;
+    private Pawn TargetPawn_A;
 
-    public Pawn TargetPawn_B;
+    private Pawn TargetPawn_B;
 
-    public CompProperties_HemostaticStation Props => props as CompProperties_HemostaticStation;
+    private CompProperties_HemostaticStation Props => props as CompProperties_HemostaticStation;
 
     public override void CompTick()
     {

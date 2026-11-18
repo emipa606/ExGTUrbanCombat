@@ -6,7 +6,7 @@ namespace MYDE_ExGTUrbanCombat;
 [StaticConstructorOnStartup]
 public class Comp_BarricadeExplosion_CE : ThingComp
 {
-    public CompProperties_BarricadeExplosion_CE Props => props as CompProperties_BarricadeExplosion_CE;
+    private CompProperties_BarricadeExplosion_CE Props => props as CompProperties_BarricadeExplosion_CE;
 
     public override void PostPostApplyDamage(DamageInfo dinfo, float totalDamageDealt)
     {

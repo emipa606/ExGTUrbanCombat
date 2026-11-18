@@ -9,37 +9,37 @@
   <Project Path="ExperimentalGear/ExperimentalGear.csproj" Type="0bca1212-06f7-41e4-924a-1924a34d8d27" />
   <Project Path="MYDE_ExGTUrbanCombat/MYDE_ExGTUrbanCombat.csproj" Type="dfa8904b-43c7-49be-89df-57acad9eafe4" />
   <Project Path="WeaponUtilityII/WeaponUtilityII.csproj" Type="265df8f3-3190-4a1e-9df0-0dac6f50b7e3" />
-  <Folder Name="/XML/1.6/Defs/ApparelLayerDefs/">
-    <File Path="../1.6/Defs/ApparelLayerDefs/ApparelLayerDefs.xml" />
-  </Folder>
-  <Folder Name="/XML/1.6/Defs/Apparel/">
-    <File Path="../1.6/Defs/Apparel/ST_Apparel.xml" />
-  </Folder>
-  <Folder Name="/XML/1.6/Patches/">
-    <File Path="../1.6/Patches/Human.xml" />
-    <File Path="../1.6/Patches/Patches.xml" />
-    <File Path="../1.6/Patches/Thing.xml" />
-  </Folder>
-  <Folder Name="/XML/1.6/Defs/ThingDefs_Races/">
-    <File Path="../1.6/Defs/ThingDefs_Races/Races_Mechanoids_Light.xml" />
-  </Folder>
   <Folder Name="/XML/About/">
     <File Path="../About/about.xml" />
   </Folder>
-  <Folder Name="/XML/1.6/Defs/RecipeDefs/">
-    <File Path="../1.6/Defs/RecipeDefs/Recipes_Production.xml" />
+  <Folder Name="/XML/1.7/Defs/Weapons/">
+    <File Path="../1.7/Defs/Weapons/RangedIndustrial.xml" />
+    <File Path="../1.7/Defs/Weapons/ST_MechArm.xml" />
   </Folder>
-  <Folder Name="/XML/1.6/Defs/Items/">
-    <File Path="../1.6/Defs/Items/ST_S.xml" />
+  <Folder Name="/XML/1.7/Defs/DamageDef/">
+    <File Path="../1.7/Defs/DamageDef/Damage.xml" />
   </Folder>
-  <Folder Name="/XML/1.6/Defs/Weapons/">
-    <File Path="../1.6/Defs/Weapons/RangedIndustrial.xml" />
-    <File Path="../1.6/Defs/Weapons/ST_MechArm.xml" />
+  <Folder Name="/XML/1.7/Defs/SoundDef/">
+    <File Path="../1.7/Defs/SoundDef/Sounds.xml" />
   </Folder>
-  <Folder Name="/XML/1.6/Defs/DamageDef/">
-    <File Path="../1.6/Defs/DamageDef/Damage.xml" />
+  <Folder Name="/XML/1.7/Defs/Items/">
+    <File Path="../1.7/Defs/Items/ST_S.xml" />
   </Folder>
-  <Folder Name="/XML/1.6/Defs/SoundDef/">
-    <File Path="../1.6/Defs/SoundDef/Sounds.xml" />
+  <Folder Name="/XML/1.7/Defs/ApparelLayerDefs/">
+    <File Path="../1.7/Defs/ApparelLayerDefs/ApparelLayerDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RecipeDefs/">
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_Production.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Races/">
+    <File Path="../1.7/Defs/ThingDefs_Races/Races_Mechanoids_Light.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Human.xml" />
+    <File Path="../1.7/Patches/Patches.xml" />
+    <File Path="../1.7/Patches/Thing.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Apparel/">
+    <File Path="../1.7/Defs/Apparel/ST_Apparel.xml" />
   </Folder>
 </Solution>

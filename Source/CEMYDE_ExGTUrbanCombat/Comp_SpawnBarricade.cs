@@ -9,13 +9,13 @@ namespace MYDE_ExGTUrbanCombat;
 [StaticConstructorOnStartup]
 public class Comp_SpawnBarricade : ThingComp
 {
+    private int ColdDownTick;
+
+    private string Label;
     private Texture2D barricadeFinish;
     private Texture2D barricadeUnFinish;
-    public int ColdDownTick;
 
-    public string Label;
-
-    public CompProperties_SpawnBarricade Props => props as CompProperties_SpawnBarricade;
+    private CompProperties_SpawnBarricade Props => props as CompProperties_SpawnBarricade;
 
     private static List<IntVec3> GetPos_North(IntVec3 Pos)
     {

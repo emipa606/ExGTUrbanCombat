@@ -4,6 +4,8 @@ namespace MYDE_ExGTUrbanCombat;
 
 public class CompProperties_BarricadeExplosion_CE : CompProperties
 {
+    public readonly int ExplosiveRange_Max = 9;
+    public readonly int ExplosiveRange_Num = 2;
     public readonly float armorPenetrationBase = -1f;
 
     public readonly int damageAmountBase = -1;
@@ -11,9 +13,6 @@ public class CompProperties_BarricadeExplosion_CE : CompProperties
     public readonly bool doVisualEffects = true;
 
     public readonly float explosiveRadius = 1.9f;
-
-    public readonly int ExplosiveRange_Max = 9;
-    public readonly int ExplosiveRange_Num = 2;
 
     public readonly int postExplosionSpawnThingCount = 1;
 

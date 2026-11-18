@@ -6,7 +6,7 @@ public class Verb_ThrowRandomGrenade : Verb_LaunchProjectileStatic
 {
     private ThingDef _cachedRandomProj;
 
-    public RandomGrenadeExtension Extension
+    private RandomGrenadeExtension Extension
     {
         get
         {
@@ -18,7 +18,7 @@ public class Verb_ThrowRandomGrenade : Verb_LaunchProjectileStatic
 
     public override ThingDef Projectile => Extension != null ? RandomProjectile : base.Projectile;
 
-    public ThingDef RandomProjectile
+    private ThingDef RandomProjectile
     {
         get
         {

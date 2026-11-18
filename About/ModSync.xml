@@ -2,7 +2,7 @@
 <ModSyncNinjaData>
   <ID>77022226-5c1c-4b94-b6f8-e529681ca293</ID>
   <ModName>ExGT UrbanCombat (Continued)</ModName>
-  <Version>1.6.1</Version>
+  <Version>1.7.0</Version>
   <SaveBreaking>False</SaveBreaking>
   <Host name="Github">
     <Owner>emipa606</Owner>
@@ -12,4 +12,3 @@
     <Branch>master</Branch>
   </Host>
 </ModSyncNinjaData>
-

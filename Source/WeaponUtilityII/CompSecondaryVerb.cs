@@ -13,9 +13,9 @@ internal class CompSecondaryVerb : ThingComp
 
     private Texture2D secondaryGraphic;
 
-    public CompProperties_SecondaryVerb Props => (CompProperties_SecondaryVerb)props;
+    private CompProperties_SecondaryVerb Props => (CompProperties_SecondaryVerb)props;
 
-    public bool IsSecondaryVerbSelected => isSecondaryVerbSelected;
+    private bool IsSecondaryVerbSelected => isSecondaryVerbSelected;
 
     private CompEquippable EquipmentSource
     {
@@ -36,7 +36,7 @@ internal class CompSecondaryVerb : ThingComp
         }
     }
 
-    public Pawn CasterPawn => Verb.caster as Pawn;
+    private Pawn CasterPawn => Verb.caster as Pawn;
 
     private Verb Verb
     {

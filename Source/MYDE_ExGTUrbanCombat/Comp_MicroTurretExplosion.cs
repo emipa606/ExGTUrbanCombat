@@ -5,9 +5,9 @@ namespace MYDE_ExGTUrbanCombat;
 [StaticConstructorOnStartup]
 public class Comp_MicroTurretExplosion : ThingComp
 {
-    public int ExplosionDelayTick;
+    private int ExplosionDelayTick;
 
-    public CompProperties_MicroTurretExplosion Props => props as CompProperties_MicroTurretExplosion;
+    private CompProperties_MicroTurretExplosion Props => props as CompProperties_MicroTurretExplosion;
 
     public override void PostExposeData()
     {

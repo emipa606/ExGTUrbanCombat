@@ -4,7 +4,7 @@ namespace ExperimentalGear;
 
 public class Verb_ShootConsumeDurablility : Verb_Shoot
 {
-    public DurabilityCostExtension Extension
+    private DurabilityCostExtension Extension
     {
         get
         {

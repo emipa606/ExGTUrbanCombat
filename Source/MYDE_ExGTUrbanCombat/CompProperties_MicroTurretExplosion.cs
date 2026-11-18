@@ -4,13 +4,12 @@ namespace MYDE_ExGTUrbanCombat;
 
 public class CompProperties_MicroTurretExplosion : CompProperties
 {
+    public readonly int ExplosionDelayTickMax = 15000;
     public readonly float armorPenetrationBase = -1f;
 
     public readonly int damageAmountBase = -1;
 
     public readonly bool doVisualEffects = true;
-
-    public readonly int ExplosionDelayTickMax = 15000;
 
     public readonly float explosiveRadius = 1.9f;
 
@@ -19,6 +18,7 @@ public class CompProperties_MicroTurretExplosion : CompProperties
     public readonly int preExplosionSpawnThingCount = 1;
 
     public readonly float propagationSpeed = 1f;
+    public string ExplosionLabel;
     public bool applyDamageToExplosionCellsNeighbors;
 
     public float chanceToStartFire;
@@ -26,7 +26,6 @@ public class CompProperties_MicroTurretExplosion : CompProperties
     public bool damageFalloff;
 
     public bool explodeOnKilled;
-    public string ExplosionLabel;
 
     public SoundDef explosionSound;
 
