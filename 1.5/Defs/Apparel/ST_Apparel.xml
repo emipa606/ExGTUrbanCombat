@@ -279,7 +279,7 @@
   <!--机动掩体====================-->
   <ThingDef ParentName="BaseBullet">
     <defName>MYDE_Projectile_SpawnBarricade</defName>
-    <label>机动掩体·发射物</label>
+    <label>Mobile Cover · Projectiles</label>
     <graphicData>
       <texPath>Things/Building/ST_BarricadeIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -520,7 +520,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>MYDE_Projectile_MicroTurret</defName>
-    <label>机枪塔·发射物</label>
+    <label>Machine Gun Turret · Projectiles</label>
     <graphicData>
       <texPath>Things/Building/TurretMicro_MenuIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -773,7 +773,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>MYDE_Projectile_HemostaticStation</defName>
-    <label>止血平台·发射物</label>
+    <label>Hemostatic Platform · Projectile</label>
     <graphicData>
       <texPath>Things/Building/ST_HemostaticStation</texPath>
       <graphicClass>Graphic_Single</graphicClass>
